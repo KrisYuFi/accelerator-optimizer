@@ -1,0 +1,53 @@
+# Compiled files
+*.o
+*.so
+*.a
+*.exe
+*.out
+
+# Build directories
+build/
+bin/
+lib/
+
+# NPU/CUDA build artifacts
+*.cubin
+*.ptx
+*.fatbin
+*.d
+
+# Test artifacts
+population/active/
+population/eliminated/
+profiles/
+benchmarks/
+state/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Claude Code
+.claude/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
